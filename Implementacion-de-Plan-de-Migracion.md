@@ -159,4 +159,5 @@ Ya que todo funcionó en local, pasamos el clúster a un entorno distribuido rea
 
 ![Captura de pantalla 2](https://i.ibb.co/G4mhw5HC/Screenshot-2026-11-26-174530.png)
 
-Con los 3 nodos funcionando entre ambas laptops corrimos las pruebas de carga y de fallos; los resultados completos quedaron en 
+Con los 3 nodos funcionando entre ambas laptops corrimos las pruebas de carga y de fallos; los resultados completos quedaron en [Reporte de pruebas de desempeño](https://github.com/dangwii/sistemadistribuido3capas/wiki/Reporte-de-Pruebas-de-Desempe%C3%B1o-en-K3s)
+
